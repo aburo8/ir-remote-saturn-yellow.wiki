@@ -1,5 +1,3 @@
-# SATURN-YELLOW WIKI
-
 Welcome to the saturn-yellow project wiki!
 
 This is a project targeted at the development of a Blockchain Based IR Universal Remote Controller.
