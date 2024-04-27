@@ -2,15 +2,16 @@ The team members behind the delivery of the saturn-yellow project are *Alexander
 
 [TEAM PHOTO HERE!]
 
+***
 The contact details and main contributions of each of the team members are listed below -
 
-Alexander Burovanov
+**Alexander Burovanov**
 ```
 - PC GUI
 - Transmitter Firmware
 ```
 
-Benjamin Terrance
+**Benjamin Terrance**
 ```
 - Controller Firmware
 ```
