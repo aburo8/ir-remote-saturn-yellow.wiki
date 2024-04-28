@@ -8,13 +8,13 @@
 # DK Board
 - Acts as IR Receiver/Transmitter Unit
 
-## IR Transmitter
+<## IR Transmitter
 - Connected to DK board
 - Used to transmit IR packets to appliances
 
 ## IR Receiver
 - Receives incoming IR packets to display on the PC GUI.
-- Purpose is for testing & mapping existing appliance controllers.
+- Purpose is for testing & mapping existing appliance controllers.>
 
 # WIFI M5Core2 Remote Controls
 [[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/m5_Core2_flowChart.png]]
