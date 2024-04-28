@@ -1,5 +1,5 @@
 # Hardware Architecture
-[COMPLETED top level of all hardware]
+![IR Transmitter/Receiver Modules](https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/hardware_architecture.png)
 
 [NEED TO COMPLETE individual flow charts for microcontrollers and PC GUI]
 
