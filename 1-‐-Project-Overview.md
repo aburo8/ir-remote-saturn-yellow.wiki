@@ -9,7 +9,7 @@ This project seeks to resolve the issue by:
 
 # Key Performance Indicators (KPIs)
 1. Remote controllers work, using M5Core2's, anywhere within WiFi network. 
-2. Configure appliances by reading their existing scan codes.  
-3. Immutable logging present on Blockchain. 
-4. Effective use of multiple controllers. 
+2. Configure appliances by reading their existing scan codes using the IR receiver sensor.  
+3. Immutable logging present on Blockchain and able to be displayed on PC software. 
+4. Effective use of multiple controllers to control the same IR transmitter. 
 5. Effective transmission and control of IR receiving devices. 
