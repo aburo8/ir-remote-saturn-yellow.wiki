@@ -5,7 +5,9 @@
 # MQTT
 - MQTT broker running in AWS
 - PC Publishes configuration files, controllers receive from broker.
+- message protocol diagram
 
 # Blockchain
 - decentralized record tracking
 - transaction logging
+- smart contract example
