@@ -15,4 +15,4 @@ The IR transmitter is used to output the relevant IR signal to control IR receiv
 TODO: ADD HOW THE SENSOR IS INTEGRATED
 
 # Accelerometer
-The accelerometer is used to provide different button layouts on the screen of the M5 core2 by sensing changes in the orientation of the device. The type of data required is the full 2g scale of the acceleration produced from each axis. The LIS3DH will be integrated with the M5 Core2 via I2C communication protocol. 
+The accelerometer is used to provide different button layouts on the screen of the M5 core2 by sensing changes in the orientation of the device. The type of data required is the full 2g scale of the acceleration produced from each axis, the orientation of the device will be measured from this data. The LIS3DH will be integrated with the M5 Core2 via I2C communication protocol. 
