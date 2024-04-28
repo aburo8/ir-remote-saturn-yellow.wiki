@@ -1,5 +1,7 @@
 # Hardware Architecture
-[COMPLETED (the top level of all hardware, not individual flow charts for microcontrollers and PC GUI)]
+[COMPLETED top level of all hardware]
+
+[NEED TO COMPLETE individual flow charts for microcontrollers and PC GUI]
 
 ## DIKW Pyramid
 [COMPLETED] 
