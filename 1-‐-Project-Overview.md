@@ -5,6 +5,7 @@ This project seeks to resolve the issue by developing:
 **Retrofitting smart home connectivity to IR receiving appliances by universal Blockchain-powered IR remote controllers operational anywhere within the home network's range.**
 
 
+
 # Key Performance Indicators (KPIs)
 1. Remote controllers work, using M5Core2's, anywhere within WiFi network. 
 2. Configure appliances by reading their existing scan codes.  
