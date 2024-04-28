@@ -9,4 +9,4 @@ The IR receiver is being used to display received IR commands on the PC Software
 
 
 # Accelerometer
-[BEN]
+Provided from LIS3DH accelerometer communicating to M5 Core2 via I2C communication protocol. 
