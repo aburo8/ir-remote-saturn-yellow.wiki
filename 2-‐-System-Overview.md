@@ -17,6 +17,7 @@
 - Purpose is for testing & mapping existing appliance controllers.
 
 # WIFI M5Core2 Remote Controls
+[[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/m5_Core2_flowChart.png]]
 - 2 of them in the network
 - Receive configuration files via MQTT using PC software
 - Write transactions to block chain when buttons are pressed
