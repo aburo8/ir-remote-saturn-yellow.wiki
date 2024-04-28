@@ -1,7 +1,26 @@
 # Hardware Architecture
+- flow chart of hardware architecture
+- Similar to top-level flow-chart but add details surrounding hardware
+- explain how the hardware will interface
 
-# IR Transmitter
+# DK Board
+- Acts as IR Receiver/Transmitter Unit
 
-# WIFI Controllers
+## IR Transmitter
+- Connected to DK board
+- Used to transmit IR packets to appliances
 
-# Software
+## IR Receiver
+- Receives incoming IR packets to display on the PC GUI.
+- Purpose is for testing & mapping existing appliance controllers.
+
+# WIFI M5Core2 Remote Controls
+- 2 of them in the network
+- Receive configuration files via MQTT using PC software
+- Write transactions to block chain when buttons are pressed
+- Running ZephyrOS
+
+# PC Software
+- Python based PC GUI
+- Interfaces with Blockchain & MQTT etc
+- Allows users to configure appliances
