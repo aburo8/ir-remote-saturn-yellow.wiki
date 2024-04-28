@@ -1,7 +1,5 @@
 # Hardware Architecture
-- flow chart of hardware architecture
-- Similar to top-level flow-chart but add details surrounding hardware
-- explain how the hardware will interface
+[COMPLETED]
 
 ## DIKW Pyramid
 - include pyramid abstraction
