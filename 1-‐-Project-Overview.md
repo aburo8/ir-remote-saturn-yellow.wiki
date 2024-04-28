@@ -2,7 +2,7 @@
 Have you ever lost the remote for your TV at home? Without the remote for the TV, you can't turn it on, adjust the volume or change the channel --the TV is essentially rendered useless. These complications become worse if you own a home theatre system. Home theatres include many different systems that work together, meaning different remotes for the sound, projector, lights and even perhaps the DVD player! With modern day technology and smart home automation, how can this problem be tackled? 
 
 This project seeks to resolve the issue by developing:
-**Retrofitting smart home connectivity to IR receiving appliances by universal Blockchain-powered IR remote controllers operational anywhere within athe home network's range. **
+**Retrofitting smart home connectivity to IR receiving appliances by universal Blockchain-powered IR remote controllers operational anywhere within the home network's range.**
 
 
 # Key Performance Indicators (KPIs)
