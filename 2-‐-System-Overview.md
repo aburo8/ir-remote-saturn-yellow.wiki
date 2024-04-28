@@ -3,6 +3,9 @@
 - Similar to top-level flow-chart but add details surrounding hardware
 - explain how the hardware will interface
 
+## DIKW Pyramid
+- include pyramid abstraction
+
 # DK Board
 - Acts as IR Receiver/Transmitter Unit
 
