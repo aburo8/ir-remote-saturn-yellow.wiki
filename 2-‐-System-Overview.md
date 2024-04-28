@@ -1,8 +1,8 @@
 # Hardware Architecture
-[COMPLETED]
+[COMPLETED (the top level of all hardware, not individual flow charts for microcontrollers and PC GUI)]
 
 ## DIKW Pyramid
-- include pyramid abstraction
+[COMPLETED] 
 
 # DK Board
 - Acts as IR Receiver/Transmitter Unit
