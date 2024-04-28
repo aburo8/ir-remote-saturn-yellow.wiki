@@ -4,8 +4,7 @@
 [NEED TO COMPLETE individual flow charts for microcontrollers and PC GUI]
 
 ## DIKW Pyramid
-[COMPLETED] 
-
+[[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/dikw_pyramid.png]]
 # DK Board
 - Acts as IR Receiver/Transmitter Unit
 
