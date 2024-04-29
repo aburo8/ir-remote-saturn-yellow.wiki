@@ -14,4 +14,4 @@ This project seeks to resolve the issue by:
 4. Immutable logging present on Blockchain and able to be displayed on PC GUI. 
 5. Effective use of multiple controllers to control the same IR transmitter, use of orientation to select IR transmission options for different devices. 
 
-#[//]: 5. Effective transmission and control of IR receiving devices by configuration updates over MQTT.
+#[//]: (5. Effective transmission and control of IR receiving devices by configuration updates over MQTT.)
