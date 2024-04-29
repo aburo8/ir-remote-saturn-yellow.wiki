@@ -16,10 +16,16 @@ The protocol message diagram below demonstrates the MQTT Interface between the P
 
 Blockchain IoT combines the security and transparency of blockchain technology with the vast network of interconnected devices in the Internet of Things (IoT). It enables secure and decentralized communication and data exchange among IoT devices, ensuring data integrity and authenticity. 
 
-Within the context of the problem the blockchain ledger will store all of the actions executed by the users on the M5Core2 universal remote controllers. This transaction ledger is then used to implement the parental controls via smart contracts. Each transaction will contain the following properties:
+Within the context of the problem the blockchain ledger will store all of the actions executed by the users on the M5Core2 universal remote controllers. This transaction ledger is then used to implement the parental controls via smart contracts.
+
+Each transaction will contain the following properties:
 
 - controller signature
 - transmitter signature
 - transmitter payload
 
-The smart contracts will process the incoming transactions from the controllers and emit a signal to the relevant transmitter (based on the transmitter signature) to emit the corresponding IR payload packet.
+The smart contracts will process the incoming transactions from the controllers and emit a signal to the relevant transmitter (based on the transmitter signature) to emit the corresponding IR payload. This will result in the control of the associated appliances.
+
+The high level block chain architecture can been seen in the diagram below -
+
+[DIAGRAM HERE]
