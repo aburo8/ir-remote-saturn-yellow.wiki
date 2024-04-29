@@ -27,3 +27,5 @@
 - Python based PC GUI
 - Interfaces with Blockchain & MQTT etc
 - Allows users to configure appliances
+
+# Algorithm scheme 
