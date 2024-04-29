@@ -1,8 +1,6 @@
 # Hardware Architecture
 [[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/hardware_architecture.png]]
 
-[NEED TO COMPLETE individual flow charts for microcontrollers and PC GUI]
-
 ## DIKW Pyramid
 [[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/dikw_pyramid.png]]
 # DK Board
@@ -15,6 +13,8 @@
 ## IR Receiver
 - Receives incoming IR packets to display on the PC GUI.
 - Purpose is for testing & mapping existing appliance controllers.
+
+[[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/IR_threads.png]]
 
 # WIFI M5Core2 Remote Controls
 [[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/m5_Core2_flowChart.png]]
