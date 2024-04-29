@@ -4,9 +4,9 @@ The hardware architecture involves using MQTT for configuring multiple remote co
 [[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/hardware_architecture.png]]
 
 ## DIKW Pyramid
-[[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/dikw_pyramid.png]]
+The DIKW pyramid figure below provides a scenario for which the system can operate within. 
 
-This DIKW pyramid provides a scenario for which the system can operate within. 
+[[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/dikw_pyramid.png]]
 
 
 # nRF52840DK Board
@@ -17,9 +17,9 @@ The nRF52840DK board will operate the IR receiver and the IR transmitter. Scan c
 [[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/IR_receiver.png]]
 
 # WIFI M5Core2 Remote Controls
-[[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/m5_Core2_flowChart.png]]
-
 Two M5Core2's are used as remote controllers to demonstrate operation of multiple devices working within the same WiFi network. When a button is pressed on the screen of the M5Core2, a Blockchain command is added for execution (this command is subsequently read by the nRF52840DK board). For universal functionality, each button on the screen of the M5Core2 can be customized using MQTT, and multiple buttons can be selected by changing the orientation of the device (using the LIS3DH accelerometer). The M5Core2 will operate using Zephyr RTOS. 
+
+[[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/m5_Core2_flowChart.png]]
 
 # PC Software
 The main purpose of the PC GUI is for scan code verification and customization of the button layout used on the M5Core2 remote controllers. Scan codes received on the IR receiver will be displayed on the PC GUI. The button layout (including button colors, which orientation will display what button and naming of button layout) will also be configured on the PC GUI and transmitted over MQTT. This customization provides the universal functionality of the system so that different appliances can be configured, and their commands can be uploaded onto the remote. The Blockchain transaction history read by the PC software will display an immutable history log of button presses performed on each remote controller. 
