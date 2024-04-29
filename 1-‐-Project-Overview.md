@@ -13,5 +13,3 @@ This project seeks to resolve the issue by:
 3. Configure appliances by reading their existing scan codes using the IR receiver sensor, display this scan code onto a PC GUI.  
 4. Immutable logging present on Blockchain and able to be displayed on PC GUI. 
 5. Effective use of multiple controllers to control the same IR transmitter, use of orientation to select IR transmission options for different devices. 
-
-#[//]: (5. Effective transmission and control of IR receiving devices by configuration updates over MQTT.)
