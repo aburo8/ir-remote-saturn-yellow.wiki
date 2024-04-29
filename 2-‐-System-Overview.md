@@ -9,12 +9,13 @@
 ## IR Transmitter
 - Connected to DK board
 - Used to transmit IR packets to appliances
+[[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/IR_transmitter.png]]
 
 ## IR Receiver
 - Receives incoming IR packets to display on the PC GUI.
 - Purpose is for testing & mapping existing appliance controllers.
 
-[[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/IR_threads.png]]
+[[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/IR_receiver.png]]
 
 # WIFI M5Core2 Remote Controls
 [[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/m5_Core2_flowChart.png]]
