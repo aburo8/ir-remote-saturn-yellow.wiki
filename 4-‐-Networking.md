@@ -10,7 +10,7 @@ To facilitate communication between the M5Core2 Universal Controllers and the PC
 
 The protocol message diagram below demonstrates the MQTT Interface between the PC Software, Broker & M5Core2 Controllers.
 
-[DIAGRAM HERE]
+![MQTT Protocol Message Diagram](https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/protocol_message_diagram_mqtt_v2.png)
 
 ## Blockchain IoT Network
 
