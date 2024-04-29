@@ -1,30 +1,24 @@
 # Hardware Architecture
+The hardware architecture involves using MQTT for configuring multiple remote controllers within a shared WiFi network, then adding Blockchain commands to trigger transmission of the signal via an IR transmitter. The nRF52840DK board will read the Blockchain commands to emit the IR signal following the configuration specified on the M5Core2. Each remote controller's button layout is customizable for universal remote-control capabilities, allowing different commands to be triggered based on button presses and remote orientation. An infrared scan code receiver verifies the accurate transmission of IR signals, which is then displayed on PC software. This architecture supports multiple controllers operating simultaneously across devices within the same WiFi network. 
+
 [[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/hardware_architecture.png]]
 
 ## DIKW Pyramid
 [[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/dikw_pyramid.png]]
-# DK Board
-- Acts as IR Receiver/Transmitter Unit
+This DIKW pyramid provides a scenario for which the system can operate within. 
 
-## IR Transmitter
-- Connected to DK board
-- Used to transmit IR packets to appliances
+
+# nRF52840DK Board
+The nRF52840DK board will operate the IR receiver and the IR transmitter. Scan codes received from the IR receiver are processed and shown on the PC software for verification. Following a button press, the Blockchain command is read by the nRF52840DK board and the specified IR signal is emitted using the IR transmitter. 
+
 [[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/IR_transmitter.png]]
-
-## IR Receiver
-- Receives incoming IR packets to display on the PC GUI.
-- Purpose is for testing & mapping existing appliance controllers.
 
 [[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/IR_receiver.png]]
 
 # WIFI M5Core2 Remote Controls
 [[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/m5_Core2_flowChart.png]]
-- 2 of them in the network
-- Receive configuration files via MQTT using PC software
-- Write transactions to block chain when buttons are pressed
-- Running ZephyrOS
+
+Two M5Core2's are used as remote controllers to demonstrate operation of multiple devices working within the same WiFi network. When a button is pressed on the screen of the M5Core2, a Blockchain command is added for execution (this command is subsequently read by the nRF52840DK board). For universal functionality, each button on the screen of the M5Core2 can be customized using MQTT, and multiple buttons can be selected by changing the orientation of the device (using the LIS3DH accelerometer). The M5Core2 will operate using Zephyr RTOS. 
 
 # PC Software
-- Python based PC GUI
-- Interfaces with Blockchain & MQTT etc
-- Allows users to configure appliances
+The main purpose of the PC GUI is for scan code verification and customization of the button layout used on the M5Core2 remote controllers. Scan codes received on the IR receiver will be displayed on the PC GUI. The button layout (including button colors, which orientation will display what button and naming of button layout) will also be configured on the PC GUI and transmitted over MQTT. This customization provides the universal functionality of the system so that different appliances can be configured, and their commands can be uploaded onto the remote. The Blockchain transaction history read by the PC software will display an immutable history log of button presses performed on each remote controller. 
