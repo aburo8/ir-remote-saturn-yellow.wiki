@@ -5,6 +5,7 @@ The hardware architecture involves using MQTT for configuring multiple remote co
 
 ## DIKW Pyramid
 [[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/dikw_pyramid.png]]
+
 This DIKW pyramid provides a scenario for which the system can operate within. 
 
 
