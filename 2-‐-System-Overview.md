@@ -27,3 +27,5 @@ _Note: it is assumed that the controllers are all on the same network, specifica
 The main purpose of the PC GUI is for scan code verification and customization of the button layout used on the M5Core2 remote controllers. Scan codes received on the IR receiver will be displayed on the PC GUI. The button layout (including button colors, which orientation will display what button and naming of button layout) will also be configured on the PC GUI and transmitted over MQTT. This customization provides the universal functionality of the system so that different appliances can be configured, and their commands can be uploaded onto the remote. The Blockchain transaction history read by the PC software will display an immutable history log of button presses performed on each remote controller. 
 
 [[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/blockchain_trans.png]]
+
+[[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/scan_trans.png]]
