@@ -28,4 +28,4 @@ The main purpose of the PC GUI is for scan code verification and customization o
 
 [[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/blockchain_trans.png]]
 
-[[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/scan_trans.png]]
+[[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/Scan_trans.png]]
