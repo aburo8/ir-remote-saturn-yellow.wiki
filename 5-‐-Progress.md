@@ -11,4 +11,4 @@ This page is a timeline of the progress towards the project.
 
 28/04/2024 - Initial Progress for Milestone
 - Wrote initial GUI code
-- Working ZephyrOS on M5Core2
+- Working Micropython on M5Core2
