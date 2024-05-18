@@ -16,4 +16,4 @@ The IR transmitter is used to output the relevant IR signal to control IR receiv
 # Accelerometer
 [[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/lis3dh.jpg]]
 
-The LIS3DH accelerometer is used to provide different button layouts on the screen of the M5 core2 by sensing changes in the orientation of the device. The type of data required is a 1Hz, 16-bit data output providing a full 2g scale of the acceleration produced from the x and y axis. The orientation of the device will be measured from this data. The LIS3DH will be integrated with the M5 Core2 using the I2C communication protocol to read the data output produced by the sensor. 
+The MPU6886 accelerometer is used to provide different button layouts on the screen of the M5 core2 by sensing changes in the orientation of the device. The type of data required is a 1Hz, 16-bit data output providing a full 2g scale of the acceleration produced from the x and y axis. The orientation of the device will be measured from this data. The MPU6886 will be integrated with the M5 Core2 using the I2C communication protocol to read the data output produced by the sensor. 
