@@ -47,6 +47,8 @@ The main reason that the Gateway server acts as middleware for controller config
 
 As demonstrated by the network diagram, MQTT is also used to facilitate the communication interface between the Controllers and the Transmitter. Once again, the Gateway Server acts as middleware for this interaction since to enforce parental controls.
 
+Lastly, the M5Core2 devices publish their blockchain transaction data to the `blockchain` topic, which the Peripheral Gateway is subscribed to. Upon receiving messages from this topic, the provided transaction data is signed accordingly and sent to the blockchain network via a HTTP request.
+
 The protocol message diagram below demonstrates the MQTT Interface between the PC Software, Broker & M5Core2 Controllers.
 
 ![MQTT Protocol Message Diagram](https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/protocol_message_diagram_mqtt_v2.png)
