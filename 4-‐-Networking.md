@@ -20,12 +20,11 @@ For the scope of this project, the three parental control options that have been
 
 3. Control History - Parents can see their control history of each controller from the PC Software. (Sorry kids, the immutable nature of the blockchain means that your parents **WILL** know if you lie about staying up till 1am playing Fortnite!)
 
-
 ### Implementation
 
 Whilst the ESP32 microcontrollers (which drive the M5Core2 devices) are very capable, they do not have the computational power required to sign blockchain transactions efficiently. As such, in IoT blockchain implementations it is common to implement a *"Gateway Node"* which signs the transactions and interfaces with the blockchain. This project has implemented an MQTT Peripheral Gateway which communicates with the M5Core2 devices and facilitates all communication between the controllers, transmitter, blockchain and PC Software. In a large scale application, each Gateway Node would typically have its own address for signing web3 transactions. However, for the purposes of this project, every physical device has been assigned its own address for blockchain interactions. This means that each controller, the transmitter and the PC all have their own addresses and the gateway server is signing the web3 transactions on their behalf. 
 
-The following diagram demonstrates the network -
+The following Network Overview Diagram demonstrates the network -
 
 [Diagram here]
 
@@ -42,11 +41,21 @@ The smart contracts will process the incoming transactions from the controllers 
 
 To facilitate communication between the M5Core2 Universal Controllers and the PC Software, the MQTT protocol will be used. As mentioned in [PC Software](https://github.com/aburo8/ir-remote-saturn-yellow/wiki/2-%E2%80%90-System-Overview#pc-software) the PC software enables users to configure the configurations for each of their appliances. Once configured this configuration needs to be sent to each of the connected M5Core2 Universal Controllers so users can interact with it.
 
-To facilitate this, the PC Software publishes to the `gateway` topic on the MQTT broker and submits a JSON serialised version of the configuration file. The M5Core2 Universal Controllers then subscribe to this `configuration` topic and receive the configuration updates accordingly.
+To facilitate this, the PC Software publishes to the `gateway` topic on the MQTT broker and submits a JSON serialised version of the configuration file. The gateway server subscribes to the `gateway` topic and receives the configuration data. Upon receiving the configuration data, the data is saved on the server (this is done so it can be modified accordingly to enforce parental controls from the solidity smart contract). The gateway then "forwards" the configuration message to the M5Core2 Universal Controllers by publishing to the `configuration` topic, which the controllers are subscribed to. This results in the controllers receiving their updates accordingly. See the Network Overview diagram depicted above in the [Blockchain Implementation](https://github.com/aburo8/ir-remote-saturn-yellow/wiki/4-%E2%80%90-Networking#implementation) section.
+
+The main reason that the Gateway server acts as middleware for controller configuration updates is to enable parental control enforcement when the PC Software is not running. Since the Peripheral Gateway server must run to drive the application, by storing the current configuration state on the server it means that the configuration can be modified and redistributed to the controllers accordingly in order to enforce parental controls.
+
+As demonstrated by the network diagram, MQTT is also used to facilitate the communication interface between the Controllers and the Transmitter. Once again, the Gateway Server acts as middleware for this interaction since to enforce parental controls.
 
 The protocol message diagram below demonstrates the MQTT Interface between the PC Software, Broker & M5Core2 Controllers.
 
 ![MQTT Protocol Message Diagram](https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/protocol_message_diagram_mqtt_v2.png)
+
+***
+NOTE:
+
+If you wanted to repurpose this project without the additional blockchain overhead for logging and parental controls, all that you would need to do is change the MQTT topics with the program. The universal remote controllers should be subscribed to receive configuration updates directly from the PC Software. The universal remote controllers should also be configured to publish transmission data directly to the transmitter.
+***
 
 ## Demonstration Considerations
 
