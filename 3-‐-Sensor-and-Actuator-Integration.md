@@ -14,6 +14,6 @@ The IR receiver is one of the primary sensors used within this device. This sens
 The IR transmitter is used to output the relevant IR signal to control IR receiving appliance devices. The type of data utilized by this peripheral is IR data. The device will receive IR data by reading off the most recent blockchain transactions. Whenever a user initiates a new transaction (by pressing a button on one of the M5Core2 controllers) a smart contract will emit a signal prompting the relevant transmitter to transmit the relevant IO signal. The transmitter is integrated into the system by its connection to a nRF52840DK board. By producing a modulated voltage signal, the required IR signal is transmitted.  
 
 # Accelerometer
-[[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/mpu6886.webp]]
+[[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/mpu6886.jpeg]]
 
 The MPU6886 accelerometer is used to provide different button layouts on the screen of the M5 core2 by sensing changes in the orientation of the device. The type of data required is a 1Hz, 16-bit data output providing a full 2g scale of the acceleration produced from the x and y axis. The orientation of the device will be measured from this data. The MPU6886 will be integrated with the M5 Core2 using the I2C communication protocol to read the data output produced by the sensor. 
