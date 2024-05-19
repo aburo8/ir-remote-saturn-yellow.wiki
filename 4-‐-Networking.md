@@ -26,7 +26,7 @@ Whilst the ESP32 microcontrollers (which drive the M5Core2 devices) are very cap
 
 The following Network Overview Diagram demonstrates the network -
 
-[Diagram here]
+![Network Overview Diagram](https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/network_overview.png)
 
 The following properties will be stored on the blockchain ledger:
 
