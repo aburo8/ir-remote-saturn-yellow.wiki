@@ -1,7 +1,7 @@
 # Hardware Architecture
 The hardware architecture involves using MQTT for configuring multiple remote controllers within a shared WiFi network, then adding Blockchain smart contracts to trigger transmission of the signal via an IR transmitter. The nRF52840DK board will read the Blockchain commands to emit the IR signal following the configuration specified on the M5Core2. Each remote controller's button layout is customizable for universal remote-control capabilities, allowing different commands to be triggered based on button presses and remote orientation. An infrared scan code receiver verifies the accurate transmission of IR signals, which is then displayed on PC software. The IR receiver is also use to map existing appliance remote controller buttons to into the universal remote control. This architecture supports multiple controllers operating simultaneously across devices within the same WiFi network.
 
-[[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/hardware_architecture.png]]
+[[https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/hardware_architecture2.png]]
 
 ## DIKW Pyramid
 The DIKW pyramid figure below provides a scenario for which the system can operate within. 
