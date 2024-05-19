@@ -46,3 +46,6 @@ This page is a timeline of the progress towards the project.
 - Added functionality to save configuration through power cycles
 - Updated transmitter logic and MQTT handling within GUI 
 - Updated MQTT broker configuration and added authentication with password and username
+
+20/05/24
+- See Poster for final progress
