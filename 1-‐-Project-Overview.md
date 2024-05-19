@@ -20,6 +20,6 @@ Various measures have been implemented to ensure that the project is easily reco
 * MQTT broker is to be externally hosted on a cloud service
 * Currently used Blockchain architecture can be switched to a hybrid public/private Blockchain architecture. 
 * WiFi needs to be re-configured to home network.
-* Blockchain smart contract to be re=configured for multiple home devices
+* Blockchain smart contract to be re-configured for multiple home devices
 
  
