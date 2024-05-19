@@ -13,7 +13,7 @@ This page is a timeline of the progress towards the project.
 - Wrote initial GUI code
 - Working Micropython on M5Core2
 
-![Initial GUI on PC Software](https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/protocol_message_diagram_mqtt_v2.png)
+![Initial GUI on PC Software](assets/gui_progress_1.PNG)
 
 05/05/2024
 - Created basic touch-screen layout with buttons, including title and label for buttons on M5Core2
