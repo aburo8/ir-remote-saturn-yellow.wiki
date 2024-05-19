@@ -13,3 +13,13 @@ This project seeks to resolve the issue by:
 3. Configure appliances by reading their existing scan codes using the IR receiver sensor, display this scan code onto a PC GUI, operation is 95% accurate at correctly reading scan codes.  
 4. Immutable logging present on Blockchain and able to be displayed on PC GUI and refreshed automatically to be displayed in 15 seconds. 
 5. Effective use of multiple controllers to control the same IR transmitter, use of orientation to select IR transmission options for different devices. Orientation change on M5Core2 touchscreen is sensed and changed within one second.  
+
+
+# Project Configurability and Field Deploying Plan 
+Various measures have been implemented to ensure that the project is easily reconfigurable. If this project was to be deployed in a production environment, the following changes need to be made:
+* MQTT broker is to be externally hosted on a cloud service
+* Currently used Blockchain architecture can be switched to a hybrid public/private Blockchain architecture. 
+* WiFi needs to be re-configured to home network.
+* Blockchain smart contract to be re=configured for multiple home devices
+
+ 
