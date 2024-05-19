@@ -11,7 +11,7 @@ This project seeks to resolve the issue by:
 1. Remote controllers work, using M5Core2's, anywhere within 3-meter radius of the WiFi network (mobile hotspot) to create blockchain commands for execution and receive configuration updates over MQTT.
 2. Commands are read by M5Core2 to transmit specified scan code via IR transmitter, operation occurs within 2 seconds of button press from remote controller. 
 3. Configure appliances by reading their existing scan codes using the IR receiver sensor, display this scan code onto a PC GUI, operation is 95% accurate at correctly reading scan codes.  
-4. Immutable logging present on Blockchain and able to be displayed on PC GUI and refreshed automatically to be displayed in 15 seconds. 
+4. Immutable logging present on Blockchain and able to be displayed on PC GUI and refreshed automatically to be displayed in 30 seconds. 
 5. Effective use of multiple controllers to control the same IR transmitter, use of orientation to select IR transmission options for different devices. Orientation change on M5Core2 touchscreen is sensed and changed within one second.  
 
 
