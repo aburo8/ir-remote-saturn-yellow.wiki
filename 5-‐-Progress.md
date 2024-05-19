@@ -23,7 +23,7 @@ This page is a timeline of the progress towards the project.
 - Implemented button debouncing touch screen on M5Core2
 - Initialized IR receiver using ZephyrOS on nrf52840DK board
 
-![Initial IR remote screen](https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/Initial_ir_remote_screen.png)
+![Initial IR remote screen](https://github.com/aburo8/ir-remote-saturn-yellow/blob/main/assets/Initial_ir_remote_screen2.png)
 
 11/05/24
 - Added functionality to read JSON file to change title, button color and label based on orientation of device on M5Core2
