@@ -19,9 +19,19 @@ This page is a timeline of the progress towards the project.
 - Button presses implemented to print message to serial with button debouncing on M5Core2
 - Buttons presses print different message based on orientation and button number on M5Core2
 - Implemented button debouncing touch screen on M5Core2
+- Initialized IR receiver using ZephyrOS on nrf52840DK board
 
 11/05/24
 - Added functionality to read JSON file to change title, button color and label based on orientation of device on M5Core2
+- Working NEC IR scan code receiving and decoding on nrf52840DK board
+- Initialized IR transmitter code
+- Working application configuration on GUI. Functionality to add appliance and switch names
+- Working color selector on GUI
+- Working orientation selection on GUI 
+- Created transmission thread and queue for code functionality for IR transmitter and receiver on ZephyrOS
+- JSON serialization of user selected configuration complete
+- Added numerous functionalities to GUI, including: appliance deletion, saving to disk, app icons, RGB to hex conversion
+
 
 18/05/24
 - Added functionality to receive JSON file over MQTT from PC GUI software to update configuration on M5Core2
@@ -30,3 +40,5 @@ This page is a timeline of the progress towards the project.
 - Added functionality to connect to specified WiFi network on M5Core2
 - Added functionality to save configuration updates to file on M5Core2
 - Added functionality to save configuration through power cycles
+- Updated transmitter logic and MQTT handling within GUI 
+- Updated MQTT broker configuration and added authentication with password and username
